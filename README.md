@@ -1,8 +1,18 @@
-# Jeiza Profile — Modern React
+# Jeiza Profile — v3.0
 
-Projeto de página profissional (visual/premium) em **React + Vite + TypeScript + Tailwind + Framer Motion + Recharts**.
+Perfil profissional React/Vite modernizado para `https://jeiza.nursetec.com.br`.
 
-## Rodar local
+## Principais mudanças
+- visual executivo claro e premium;
+- remoção de percentuais subjetivos e gráficos sem base objetiva;
+- foco em experiência, áreas de atuação e ferramentas reais;
+- responsividade reforçada para celular e tablet;
+- SEO e metadados para compartilhamento;
+- currículo publicado em `/assets/cv-jeiza.pdf`;
+- QR Code para o próprio perfil profissional;
+- sem dependência do Recharts.
+
+## Desenvolvimento
 ```bash
 npm install
 npm run dev
@@ -11,16 +21,9 @@ npm run dev
 ## Build
 ```bash
 npm run build
-npm run preview
 ```
 
-## Currículo PDF
-Coloque o PDF na raiz do projeto e renomeie para:
-`cv-jeiza.pdf`
+## Produção
+Copie o conteúdo de `dist/` para a raiz pública configurada no Nginx do domínio da Jeiza.
 
-## GitHub Pages
-Este projeto já está com:
-- `vite.config.ts` -> `base: "/jeiza-profile/"`
-
-Para publicar no GitHub Pages, o jeito mais correto é usar **GitHub Actions** para build e deploy do `dist/`.
-Se quiser, eu gero o workflow `.github/workflows/deploy.yml` pronto.
+Para SPA React no Nginx, mantenha fallback para `/index.html`.

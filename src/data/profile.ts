@@ -7,32 +7,57 @@ export type Experience = {
   tags: string[];
 };
 
-export type Education = {
-  title: string;
-  org: string;
-  period: string;
-};
-
 export const profile = {
-  name: "Jeiza S. Santos",
-  title:
-    "Enfermeira Auditora • Auditoria de Convênios, Preventiva e Concorrente • Gestão Hospitalar • SCIH • Qualidade e Acreditação",
+  name: "Jeiza da Silva Santos",
+  shortName: "Jeiza Santos",
+  role: "Enfermeira Auditora",
+  headline: "Auditoria hospitalar, convênios, conformidade, glosas, qualidade e gestão em saúde.",
   location: "Goiânia, Goiás — Brasil",
   email: "jeizadasilvasantos@gmail.com",
   linkedin: "https://www.linkedin.com/in/jeiza-s-santos-509090179/",
+  site: "https://jeiza.nursetec.com.br",
   summary:
-    "Enfermeira Auditora com experiência sólida em análise de contas hospitalares, auditorias preventivas, concorrentes e retrospectivas, mediação técnica com auditorias externas e foco em redução de glosas e conformidade contratual. Domínio dos sistemas Tasy e Wareline e das tabelas CBHPM, SIMPRO e BRASÍNDICE.",
+    "Enfermeira Auditora com trajetória em auditoria preventiva, concorrente, retrospectiva e analítica, atuando na conformidade de contas hospitalares, análise de glosas, interface com operadoras e melhoria dos processos assistenciais e administrativos. Experiência complementar em hemodinâmica, OPME, SCIH, qualidade e gestão hospitalar.",
 };
 
-export const skills = [
-  { name: "Auditoria hospitalar", level: 95 },
-  { name: "Auditoria de convênios", level: 92 },
-  { name: "Conformidade & contratos", level: 90 },
-  { name: "Redução de glosas", level: 88 },
-  { name: "SCIH / Controle de Infecção", level: 85 },
-  { name: "Qualidade & Acreditação", level: 84 },
-  { name: "Gestão hospitalar", level: 82 },
-  { name: "Análise (dados) & relatórios", level: 78 },
+export const highlights = [
+  { label: "Atuação", value: "Auditoria hospitalar", detail: "Preventiva • Concorrente • Retrospectiva • Analítica" },
+  { label: "Especialidade", value: "Convênios & glosas", detail: "Conformidade técnica, documental e contratual" },
+  { label: "Experiência complementar", value: "Qualidade & SCIH", detail: "Protocolos, segurança e melhoria contínua" },
+];
+
+export const practiceAreas = [
+  {
+    title: "Auditoria de contas hospitalares",
+    text: "Análise técnica e documental de contas, registros assistenciais, codificação, materiais, medicamentos e conformidade antes do faturamento.",
+  },
+  {
+    title: "Convênios, glosas e recursos",
+    text: "Identificação de causas de glosa, alinhamento com regras contratuais e mediação técnica com operadoras e prestadores.",
+  },
+  {
+    title: "Auditoria preventiva e concorrente",
+    text: "Atuação durante a jornada assistencial para identificar inconformidades precocemente e apoiar a aderência aos protocolos.",
+  },
+  {
+    title: "Qualidade, SCIH e segurança",
+    text: "Participação em processos de melhoria contínua, educação permanente, comissões e rotinas de qualidade e segurança do paciente.",
+  },
+  {
+    title: "Hemodinâmica e OPME",
+    text: "Experiência com procedimentos de alta complexidade, materiais especiais, boletins cirúrgicos e conformidade de hemodinâmica.",
+  },
+  {
+    title: "Gestão hospitalar",
+    text: "Integração entre assistência, auditoria, faturamento, suprimentos e gestão para organizar fluxos e reduzir retrabalho.",
+  },
+];
+
+export const tools = [
+  { group: "Sistemas", items: ["Tasy", "Wareline"] },
+  { group: "Tabelas", items: ["CBHPM", "SIMPRO", "BRASÍNDICE"] },
+  { group: "Auditoria", items: ["Preventiva", "Concorrente", "Retrospectiva", "Analítica"] },
+  { group: "Temas", items: ["Glosas", "OPME", "Hemodinâmica", "SCIH", "Qualidade"] },
 ];
 
 export const experience: Experience[] = [
@@ -44,7 +69,7 @@ export const experience: Experience[] = [
     bullets: [
       "Gestão e execução de auditoria retrospectiva interna, com foco em preparação e conformidade com operadoras.",
       "Padronização de fluxos de análise documental e conformidade técnica.",
-      "Mediação técnica com auditorias externas visando redução de glosas e preservação financeira."
+      "Mediação técnica com auditorias externas visando redução de glosas e preservação financeira.",
     ],
     tags: ["Retrospectiva", "Conformidade", "Glosas"],
   },
@@ -54,11 +79,11 @@ export const experience: Experience[] = [
     place: "Goiânia/GO",
     period: "Jul/2024 — Dez/2025",
     bullets: [
-      "Colaboração e implantação do processo de auditoria retrospectiva intra-hospitalar junto à rede de prestadores.",
+      "Colaboração na implantação do processo de auditoria retrospectiva intra-hospitalar junto à rede de prestadores.",
       "Estruturação e padronização de fluxos e conformidade técnica.",
-      "Interface técnica operadora ↔ instituições com foco em mitigação de perdas."
+      "Interface técnica operadora ↔ instituições com foco em mitigação de perdas.",
     ],
-    tags: ["Operadora", "Padronização", "Mitigação"],
+    tags: ["Operadora", "Padronização", "Conformidade"],
   },
   {
     org: "Hospital do Rim",
@@ -66,9 +91,9 @@ export const experience: Experience[] = [
     place: "Goiânia/GO",
     period: "Mar/2022 — Jul/2024",
     bullets: [
-      "Auditoria preventiva/operacional: correção precoce de inconformidades e otimização de recursos.",
-      "Auditoria concorrente à beira leito: adesão a protocolos e melhores práticas.",
-      "Auditoria retrospectiva/analítica: revisão de contas, codificação e análise de tendências de glosas."
+      "Auditoria preventiva e operacional para correção precoce de inconformidades e otimização de recursos.",
+      "Auditoria concorrente com foco em adesão a protocolos e melhores práticas.",
+      "Auditoria retrospectiva e analítica de contas, codificação e tendências de glosas.",
     ],
     tags: ["Preventiva", "Concorrente", "Analítica"],
   },
@@ -78,11 +103,11 @@ export const experience: Experience[] = [
     place: "Aparecida de Goiânia/GO",
     period: "Mai/2018 — Mar/2022",
     bullets: [
-      "Coordenação de auditoria interna e monitoramento de resultados ao faturamento.",
-      "Auditorias em hemodinâmica e alta complexidade, garantindo conformidade e segurança.",
-      "Educação continuada, feedbacks e participação em comitês de melhoria de qualidade."
+      "Auditoria interna e acompanhamento de resultados junto ao faturamento.",
+      "Auditorias em hemodinâmica e procedimentos de alta complexidade.",
+      "Educação continuada, feedbacks e participação em comitês de melhoria da qualidade.",
     ],
-    tags: ["Hemodinâmica", "Coordenação", "Qualidade"],
+    tags: ["Hemodinâmica", "Auditoria", "Qualidade"],
   },
   {
     org: "INCOR — Hospital e Maternidade Nossa Senhora Aparecida",
@@ -90,44 +115,27 @@ export const experience: Experience[] = [
     place: "Caldas Novas/GO",
     period: "Jan/2017 — Mar/2018",
     bullets: [
-      "Gestão híbrida (técnica, administrativa e auditoria) em alta complexidade.",
-      "Auditoria especializada em OPME e revisão de boletins cirúrgicos.",
-      "Gestão de suprimentos e interface com faturamento para eficiência do ciclo de cobrança."
+      "Atuação integrada entre coordenação assistencial, gestão administrativa e auditoria em alta complexidade.",
+      "Auditoria especializada em OPME e revisão de registros e boletins cirúrgicos.",
+      "Gestão de recursos e interface com faturamento para eficiência do ciclo da conta.",
     ],
-    tags: ["OPME", "Gestão", "Protocolos"],
+    tags: ["OPME", "Hemodinâmica", "Gestão"],
   },
 ];
 
-export const education: Education[] = [
+export const education = [
   { title: "MBA em Gestão Hospitalar", org: "Faculdade ITH", period: "2024 — 2025" },
   { title: "MBA em Qualidade e Acreditação em Saúde", org: "Faculdade ITH", period: "2024 — 2025" },
   { title: "Auditoria em Serviços de Saúde", org: "CGESP", period: "2016 — 2018" },
   { title: "SCIH — Serviço de Controle de Infecção Hospitalar", org: "CGESP", period: "2016 — 2018" },
-  { title: "Bacharel em Enfermagem", org: "Universidade Salgado de Oliveira", period: "—" },
+  { title: "Bacharel em Enfermagem", org: "Universidade Salgado de Oliveira", period: "Concluído" },
 ];
-
 
 export const certifications = [
-  { title: "Auditoria em Serviços de Saúde", org: "CGESP", year: "2016–2018" },
-  { title: "SCIH — Controle de Infecção Hospitalar", org: "CGESP", year: "2016–2018" },
-  { title: "MBA em Gestão Hospitalar", org: "Faculdade ITH", year: "2024–2025" },
-  { title: "MBA em Qualidade e Acreditação em Saúde", org: "Faculdade ITH", year: "2024–2025" },
-];
-
-export const resultsBlocks = [
-  {
-    kpi: "Redução de glosas",
-    desc: "Atuação preventiva e corretiva na conformidade documental, codificação e negociação técnica.",
-    notes: ["mapa de motivos", "planos de ação", "padronização de evidências"],
-  },
-  {
-    kpi: "Conformidade contratual",
-    desc: "Revisão técnica e alinhamento com regras das operadoras antes do envio, reduzindo retrabalho.",
-    notes: ["checklists", "auditoria por amostragem", "linha de cuidado"],
-  },
-  {
-    kpi: "Qualidade & SCIH",
-    desc: "Apoio a protocolos, melhoria contínua e segurança do paciente com base em evidências.",
-    notes: ["indicadores", "comissões", "educação continuada"],
-  },
+  "Cálculo de tabela CBHPM",
+  "Rol ANS e TUSS",
+  "SIMPRO e BRASÍNDICE — medicamentos",
+  "Introdução à auditoria de contas hospitalares e diminuição de glosas",
+  "Introdução ao faturamento na área da saúde",
+  "Principais códigos de glosas e recursos",
 ];
